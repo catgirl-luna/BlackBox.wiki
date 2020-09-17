@@ -1,0 +1,10 @@
+Mac OS X
+Save this file, find it, and double-click on it.
+
+[64-bit](https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jre_x64_mac_hotspot_11.0.8_10.pkg)
+
+Most modern Macs are 64-bit, so I will not put instructions for 32-bit Macs.
+
+How to use BlackBox
+
+Download BlackBox.jar to your Downloads folder. If you want to choose a different folder, change what you type below (if you're sure you can figure it out). Open the application "TextEdit" and click "New Document". Type `#!/bin/bash java -jar ~/Downloads/BlackBox.jar` Click Format > Make Plain Text Click File > Save. Save it as something you can remember (should use "BlackBox") and save to your desktop. Uncheck the box that says "If no extension is provided, use '.txt'." Open "Terminal" and type `chmod 755 ~/Desktop/BlackBox`. Now double-click on the file labled "BlackBox" on your Desktop and the game should run.

@@ -28,4 +28,8 @@ Enter into the Terminal: `export JAVA_HOME=/usr/lib/jvm/openjdk-11-jdk` and `exp
 
 # How to use BlackBox
 
+Unfortunately, you can't install the game very easily. There are various methods for running the file, however, I will show you what I think is the easiest for each platform. To download BlackBox.jar, click this link. Refer to your system's instructions for where to download it.
+
+WARNING! Do not delete BlackBox.jar or the file you create in the instructions below. Deleting either will mean that you will have to recreate them to make the game run.
+
 Download BlackBox.jar to your Downloads folder. If you want to choose a different folder, change what you type below (if you're sure you can figure it out). Open your favorite text editor. Some defaults are: Gedit; Kwrite; nano; vi or vim; emacs. I recommend using Gedit or Kwrite for Linux beginners. Type `#!bin/bash java -jar ~/Downloads/BlackBox.jar`. Save it with a name you can remember followed by .sh (should use "BlackBox.sh") and put on your Desktop. Open the app "Terminal" or "Command Line" and type `chmod +x ~/Desktop/BlackBox.sh`. Now double-click on the file labled "BlackBox.sh" on your Desktop and the game should run. Some Linux distros may vary slightly, but this should work.

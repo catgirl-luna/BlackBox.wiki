@@ -1,6 +1,6 @@
-Download and save this file, find it, and double-click on it. Select Yes on the prompt and enter an admin password if prompted.
-
 # How to install Java
+
+Download and save this file, find it, and double-click on it. Select Yes on the prompt and enter an admin password if prompted.
 
 [64-bit](https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jre_x64_windows_hotspot_11.0.8_10.msi)
 

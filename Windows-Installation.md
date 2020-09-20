@@ -15,3 +15,6 @@ Unfortunately, you can't install the game very easily. There are various methods
 WARNING! Do not delete BlackBox.jar or the file you create in the instructions below. Deleting either will mean that you will have to recreate them to make the game run.
 
 Download BlackBox.jar to your Downloads folder. If you want to choose a different folder, change what you type below (if you're sure you can figure it out). Right click on your desktop and choose New > Shortcut. Type `"C:\Windows\System32\cmd.exe" /k java -jar %UserProfile%\Downloads\BlackBox.jar` and click **Next**. Type a name for the shortcut (should use "BlackBox") and click **Finish**. Double-click the icon with the name you entered (probably "BlackBox") and the game should run.
+
+# Running the game after the installation
+After following the above instructions, double-click on the icon on your Desktop called "BlackBox" and the game should run.

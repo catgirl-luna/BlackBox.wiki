@@ -1,3 +1,4 @@
+# This page is in progress and is incomplete. We're sorry for any inconvenience.
 # How to install Java
 
 Download and save this file.
